@@ -44,7 +44,7 @@ You can leave all settings in their default state and click "Next" and then "Fin
 
 Run configurations can be selected and run from the top menu bar of Android Studio. The template code provided to you includes two run configurations out of the box:
 
-<run-configs.png>
+![](https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/run-configs.png)
 
  - Run App
    - This configuration will run FlappyCow on your currently selected emulator.
