@@ -50,8 +50,12 @@ Run configurations can be selected and run from the top menu bar of Android Stud
  - Run Tests
    - This configuration will run unit tests using Robolectric. 
 
-**Note: if you are unable to execute "Run App", and see an error about a missing activity (see below), run `File > Invalidate Caches and Restart`. After Android Studio restarts, it should work.
+**Note:** if you are unable to execute "Run App", and see an error about a missing activity (see below), run `File > Invalidate Caches and Restart`. After Android Studio restarts, it should work.
 
 <img src="https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/weird-error.png" width="100">
 
 <img src="https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/invalidate-cache.png" width="200">
+
+***
+
+> Please ensure that both Run App and Run Tests work properly! If you have any issues, please post on Piazza for the benefit of others who may be running into similar issues.
