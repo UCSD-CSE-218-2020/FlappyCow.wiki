@@ -15,15 +15,15 @@ Note: If you prefer to use IntelliJ IDEA Ultimate with the Android Plugin, that 
 
 You should have received a GitHub Classroom link. When you click on it, you should see the following:
 
-<insert screenshot>
+![](https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/classroom.png)
 
 Once you have chosen a team name, a copy of the template repository will be created for you. Next, make sure your group members all have access to the repository. You can find your Team settings at:
 
-https://github.com/orgs/UCSD-CSE-218-2020/teams/<name of your team>
+> https://github.com/orgs/UCSD-CSE-218-2020/teams/YourCoolTeamName
 
 Next, open Android Studio. Select "Check out an Existing Project from Version Control" from the splash menu, as shown below:
 
-<splash menu>
+![](https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/splash.png)
 
 Enter the Git URL for your team's repository, or use the handy "Log In to GitHub" button. 
 
@@ -35,4 +35,23 @@ To run FlappyCow, you will need to set up an Android emulator. From the "Tools" 
 
 You will be prompted to select a system image. Select **Pie*, aka API Level 28:
 
-<screenshot>
+![](https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/system-image.png)
+
+You can leave all settings in their default state and click "Next" and then "Finish".
+
+# Running FlappyCow
+
+Run configurations can be selected and run from the top menu bar of Android Studio. The template code provided to you includes two run configurations out of the box:
+
+<run-configs.png>
+
+ - Run App
+   - This configuration will run FlappyCow on your currently selected emulator.
+ - Run Tests
+   - This configuration will run unit tests using Robolectric. 
+
+**Note: if you are unable to execute "Run App", and see an error about a missing activity (see below), run `File > Invalidate Caches and Restart`. After Android Studio restarts, it should work.
+
+<img src="https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/weird-error.png" width="100">
+
+<img src="https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/invalidate-cache.png" width="200">
