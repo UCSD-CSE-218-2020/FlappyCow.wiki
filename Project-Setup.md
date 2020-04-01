@@ -2,11 +2,37 @@
 
 To setup this project, begin by installing the necessary dependencies:
 
- - Android Studio 3.5+
+ - [Android Studio 3.5+](https://developer.android.com/studio)
    - This includes everything you need, which is:
      - Android SDK 28
      - Java Development Kit 1.8
 
-The included internal JRE/JDK in Android Studio 3.5+ satisfies these requirements, and it will also download the appropriate Android SDK when you first open the project.
+The included internal JRE/JDK in Android Studio 3.5+ satisfies these requirements, and it will also download the appropriate Android SDK when you first open the project. 
 
 Note: If you prefer to use IntelliJ IDEA Ultimate with the Android Plugin, that is equivalent to Android Studio. However, you will have to be much more careful about your JVM/Android SDK configuration. The JRE/JDK included in IntelliJ IDEA Ultimate is a much newer version, and has some compatibility issues with some of the frameworks used in this project. If you want to use IntelliJ IDEA Ultimate, you should make sure to install JDK 1.8 (either Oracle or OpenJDK) and ensure it is configured as your project JDK.
+
+# Getting the Codebase
+
+You should have received a GitHub Classroom link. When you click on it, you should see the following:
+
+<insert screenshot>
+
+Once you have chosen a team name, a copy of the template repository will be created for you. Next, make sure your group members all have access to the repository. You can find your Team settings at:
+
+https://github.com/orgs/UCSD-CSE-218-2020/teams/<name of your team>
+
+Next, open Android Studio. Select "Check out an Existing Project from Version Control" from the splash menu, as shown below:
+
+<splash menu>
+
+Enter the Git URL for your team's repository, or use the handy "Log In to GitHub" button. 
+
+**Note: Once you check out your project, Android Studio will need a substantial amount of time to synchronize with the build configuration, download dependencies, build indices, etc. This could take a while.**
+
+# Set up an Android Emulator
+
+To run FlappyCow, you will need to set up an Android emulator. From the "Tools" menu of Android Studio, select "AVD Manager", then "Create Virtual Device" in the window that opens. We suggest using the default offered emulator, which is of a Pixel 2 device.
+
+You will be prompted to select a system image. Select **Pie*, aka API Level 28:
+
+<screenshot>
