@@ -34,7 +34,7 @@ Enter the Git URL for your team's repository, or use the handy "Log In to GitHub
 
 To run FlappyCow, you will need to set up an Android emulator. From the "Tools" menu of Android Studio, select "AVD Manager", then "Create Virtual Device" in the window that opens. We suggest using the default offered emulator, which is of a Pixel 2 device.
 
-You will be prompted to select a system image. Select **Pie*, aka API Level 28:
+You will be prompted to select a system image. Select **Pie**, aka API Level 28:
 
 ![](https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/system-image.png)
 
