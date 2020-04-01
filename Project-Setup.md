@@ -10,7 +10,7 @@ Note: If you prefer to use IntelliJ IDEA Ultimate with the Android Plugin, that 
 
 # Getting the Codebase
 
-You should have received a GitHub Classroom link. When you click on it, you should see the following:
+You should have received a GitHub Classroom link via Canvas. When you click on it, you should see the following:
 
 ![](https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/classroom.png)
 
