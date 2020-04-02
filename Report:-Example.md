@@ -1,8 +1,8 @@
 # Postmortem Report #0
 
-> **TA Note**: this example report serves to show you how to format content for your reports.
+> **TA Note**: this example report serves to show you _how to format content_ for your reports.
 >
-> It should _not_ however be taken as an example for the length or depth of disucssion in your reports. It is shorter and simpler than your actual reports should be.
+> It should _not_ be taken as an example for the content, length or depth of discussion in your reports. It is a good bit shorter and simpler than your actual reports should be.
 >
 > Some notes on tooling:
 >   - You can write your report in any word processor or format you prefer.
@@ -45,7 +45,7 @@ The following class dependency diagram illustrates the problem:
 
 ## Plan
 
-
+Our plan to address this violation of the Dependency Inversion Principle is to refactor our code to ensure that all classes depend only on interfaces, and not on concrete classes.
 
 ## Results & Reflection
 
@@ -79,6 +79,8 @@ Our UML diagram now looks like this:
 
 ![](https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/diffexample.png)
 
+Our plan was successful, as we now only depend on abstractions and not concretions. However, there are some problems with our new code. We anticipate that it is a large risk that in the future we will want to have more types of fruits and animals in our jungle simulation. Therefore, `IBananaOwner` is probably not very future-proof. 
+
 ## Validation & Testing
 
-> This section is not demonstrated in this example.
+> **TA Note:** This section is not demonstrated in this example. Here you would explain briefly what new tests you wrote, why you wrote them, and how they relate to this lab. 
