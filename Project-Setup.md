@@ -51,6 +51,8 @@ Run configurations can be selected and run from the top menu bar of Android Stud
  - Run Tests
    - This configuration will run unit tests using Robolectric. 
 
+You should make sure both of these configurations work, and use them as the basis for your own if need be. Start by checking that Run Tests works, as it is much quicker to run. 
+
 **Note:** if you are unable to execute "Run App", and see an error about a missing activity (see below), run `File > Invalidate Caches and Restart`. After Android Studio restarts, it should work.
 
 <img src="https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/weird-error.png" width="100">
