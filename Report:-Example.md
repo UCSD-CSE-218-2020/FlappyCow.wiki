@@ -19,7 +19,7 @@
   - Jane Doe (A2345678)
   - Harry Q. Bovik (A3456789)
 
-In this report, we discuss information hiding in our project, `JungleSimulator3000`, and make use of interfaces and dependency inversion to limit coupling.
+In this report, we discuss the dependency inversion principle in the context of our project, `JungleSimulator3000`.
 
 ## Problem & Analysis
 
@@ -37,16 +37,15 @@ class Gorilla {
 class Jungle { /* ... */ }
 ```
 
-The dependency inversion principles states that "high-level modules should not depend on low-level modules". We note that this is not the case in our code, as any module that imports `Banana` will now transitively/implicitly depend on `Gorilla` and `Jungle`! We just wanted a banana, but we got the gorilla holding it, and the whole jungle too! 
+The dependency inversion principles states that "high-level modules should not depend on low-level modules". We note that this is not the case in our code, as any module that imports `Banana` will now transitively/implicitly depend on `Gorilla` and `Jungle`! We just wanted a banana, but we got the gorilla holding it, and the whole jungle too.
 
 The following class dependency diagram illustrates the problem:
 
 ![](https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/uml-before.png)
 
-
 ## Plan
 
-// TODO
+
 
 ## Results & Reflection
 
