@@ -47,7 +47,7 @@ The following class dependency diagram illustrates the problem:
 
 Our plan to address this violation of the Dependency Inversion Principle is to refactor our code to ensure that all classes depend only on interfaces, and not on concrete classes. In particular, we plan to extract an interface from `Gorilla` that embodies "banana ownership", and an interface from `Jungle` that represents an environment in which a gorilla might live.
 
-## Results & Reflection
+## Results
 
 We made the following changes to our code:
 
@@ -78,6 +78,8 @@ Our UML diagram now looks like this:
 > **TA Note**: Diffs are often much more legible when shown side-by-side. This also works better for slides. One easy way to generate these is to view the diff on GitHub and take a screenshot. For example (this example is taken from a different codebase than the rest of this example):
 
 ![](https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/diffexample.png)
+
+## Reflection
 
 Our plan was successful, as we now only depend on abstractions and not concretions. However, there are some problems with our new code. We anticipate that it is a large risk that in the future we will want to have more types of fruits and animals in our jungle simulation. Therefore, `IBananaOwner` is probably not very future-proof. 
 
