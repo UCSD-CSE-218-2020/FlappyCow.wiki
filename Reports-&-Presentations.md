@@ -69,6 +69,8 @@ Only a few teams will present each Thursday. You will be notified in advance if 
 
 Your team's slides should cover the highlights of the main sections of your report as listed above, except for Verification & Testing, which you do not need to cover. Focus on identifying problems relevant to the lab and explaining what/how/why you did to address them.
 
+[Here](https://d1b10bmlvqabco.cloudfront.net/attach/jfjxbkh74i03su/hf1mcpw4t7o322/jfn8uuk9gina/Lab_2example.pdf) is one example lab from a few years ago (and from a later Lab).  While no lab is perfect, it exhibits many of the qualities I'm expecting from your labs.  One shortcoming of this slide deck is that it doesn't always explain the problem so clearly.  They also don't show before/after code side-by-side.
+
 Keep the following in mind when making your slides:
 
 - You should plan on a 12 minute presentation. You might want to practice a little to get a sense of the timing. We can't let you run long because we want to give everyone an equal chance to present. Your whole team should participate in the presentation, taking turns.
