@@ -10,15 +10,11 @@ Note: If you prefer to use IntelliJ IDEA Ultimate with the Android Plugin, that 
 
 # Getting the Codebase
 
-You should have received a GitHub Classroom link via Canvas. **One** person from your group should follow this link to create your team repository. When you click on it, you should see the following:
+You should have received a GitHub Classroom link via Canvas. When you click this link you should see something like the following:
 
-![](https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/classroom.png)
+![](https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/join-existing.png)
 
-Once you have chosen a team name, a copy of the template repository will be created for you. Next, make sure your team members all have access to the repository. You can find your Team settings at:
-
-> https://github.com/orgs/UCSD-CSE-218-2020/teams/YourCoolTeamName
-
-![](https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/add-team.png)
+If you see your team, join it. If your team does not exist yet, you can create it. Be sure to coordinate with your group members to make sure you do not create duplicates or join the wrong team!
 
 # Opening in Android Studio
 
