@@ -45,7 +45,7 @@ The following class dependency diagram illustrates the problem:
 
 ## Plan
 
-Our plan to address this violation of the Dependency Inversion Principle is to refactor our code to ensure that all classes depend only on interfaces, and not on concrete classes.
+Our plan to address this violation of the Dependency Inversion Principle is to refactor our code to ensure that all classes depend only on interfaces, and not on concrete classes. In particular, we plan to extract an interface from `Gorilla` that embodies "banana ownership", and an interface from `Jungle` that represents an environment in which a gorilla might live.
 
 ## Results & Reflection
 
