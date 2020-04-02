@@ -47,7 +47,7 @@ You should include diagrams and snippets that illustrate the changes you made to
 
 #### 5. Validation & Testing
 
-For every lab that involves working on code, or refactoring your codebase, you should write a handful of appropriate tests. These might be unit tests, integration tests, UI tests, etc.
+For every lab that involves working on code, or refactoring your codebase, you should write a handful of appropriate tests. These might be unit tests, integration tests, UI tests, etc.  These tests are to demonstrate that your changes did not break the system.
 
 In this section you should explain what tests you wrote and why. 
 
