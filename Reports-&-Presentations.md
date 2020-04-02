@@ -29,21 +29,23 @@ You should make use of code snippets and UML diagrams (once they have been intro
 
 #### 2. Plan 
 
-In this section you should identify how you plan to address the problems you identified in the first section. In plain English, describe what you intend to do, with a level of detail appropriate to the focus of the lab.
-
-You can and should use diagrams here too (as appropriate). One effective approach is to make use of before/after comparisons with diagrams from the Problem & Analysis section.
+In this section you should identify how you plan to address the problems you identified in the first section. In plain English, describe what you intend to do, with a level of detail appropriate to the focus of the lab. You can and should use diagrams or (pseudo-)code snippets here too as appropriate.
 
 _You are very strongly encouraged to do this part _before_ you start writing code!_
 
-#### 3. Results & Reflection
+#### 3. Results
 
-In this section, you will discuss how well your plan went. What did you set out to do that worked well? What didn't work well?  
+In this section, you should include diagrams and snippets that illustrate the changes you made to FlappyCow, and contrast them with the diagrams from previous sections. For the actual refactoring, you should show before/after code, preferably on the same page.  If you are presenting, remember that space is limited on a slide, so you'll often need to show code fragments, not a whole class. There are many ways to show before/after code.  For example, you'll note that in github you can choose a side-by-side view (called [Split](https://github.com/wggster/Starbuzz/commit/cbd71ba6b7d96fcce44128f0e46b5909a8f9cb3f?diff=split)) or as a single view (called Unified).
+
+Finally, if there is a subtlety in how the new code is an improvement, you should explain this as well.
+
+#### 4. Reflection
+
+In this section, you will discuss how well your plan went. What did you set out to do that worked well? What didn't work well? 
 
 If your plan went great, explain why you think it worked well. But if your plan didn't go the way you hoped it would, that's okay! In fact, it's's expected. Identify what went wrong, and what you would do differently next time.
 
 In most cases, it will be somewhere in between. Some things will work well, while others will prove to be more challenging than you expected. 
-
-You should include diagrams and snippets that illustrate the changes you made to FlappyCow, and contrast them with the diagrams from previous sections.
 
 #### 5. Validation & Testing
 
@@ -55,6 +57,7 @@ _For your in-class presentations, information from this section can be omitted._
 
 ### Important Things to Keep in Mind
 
+- In your report, where appropriate, please "cite" (link) your code.  GitHub allows citing your code down to the line level. This helps the instructors peruse your repository more easily. Please either use footnotes, or format your links (e.g. [Source](#)). 
 - Your audience is the rest of the class. You can assume the reader will be familiar with FlappyCow, but don't assume they're familiar with _your version_ of FlappyCow.
 - Your UML diagrams don't need to exhaustively include every single method or class. Include only what is needed to make your point! Less is often more!
 
