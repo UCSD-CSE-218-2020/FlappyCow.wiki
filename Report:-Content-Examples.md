@@ -77,7 +77,7 @@ Our UML diagram now looks like this:
 
 ![](https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/uml-after.png)
 
-> **TA Note**: Diffs are often much more legible when shown side-by-side. This also works better for slides. One easy way to generate these is to view the diff on GitHub and take a screenshot. For example (this example is taken from a different codebase than the rest of this example):
+> **TA Note**: Diffs are often much more legible when shown side-by-side. This also works better for slides. One easy way to generate these is to [view the diff on GitHub](https://github.com/wggster/Starbuzz/commit/cbd71ba6b7d96fcce44128f0e46b5909a8f9cb3f?diff=split) and take a screenshot. For example (this example is taken from a different codebase than the rest of this example):
 
 ![](https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/diffexample.png)
 
