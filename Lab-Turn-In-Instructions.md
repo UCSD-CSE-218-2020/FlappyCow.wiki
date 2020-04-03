@@ -10,8 +10,7 @@ For each lab, you should create a pull request from a branch named `lab01`, `lab
 
 Some notes:
   - At the deadline, (~4AM Pacific Time) the instructors will automatically make snapshot copies of your repositories. 
-    - If you realize the next morning that you need to make small changes (i.e. to fix typos) after the turn-in, you are welcome to do so, just add a comment explaining the change in your pull request. _However, substantial refactoring or testing done after the deadline will not be graded._
-    - **Warning:** the TA knows `git` quite well and will be able to tell if you try to modify timestamps.
+    - If you realize the next morning that you need to make small changes (i.e. to fix typos) after the deadline, you are welcome to do so, just add a comment explaining the change in your pull request. _However, substantial refactoring or testing done after the deadline will not be graded._
 
 ## 2. Postmortem Report
 
