@@ -39,7 +39,7 @@ class Gorilla {
 class Jungle { /* ... */ }
 ```
 
-> **TA Note:** You should cite (i.e.) link to relevant lines in your repository. See [here](https://help.github.com/en/github/managing-your-work-on-github/creating-a-permanent-link-to-a-code-snippet) for instructions. For example: [(source)](https://github.com/wggster/Starbuzz/blob/ee200f88b5b6cd345e876c264a6d055007ecf35e/app/src/main/java/edu/ucsd/wgg/starbuzz/Drink.java#L6).
+> **TA Note:** You should cite (i.e.) link to relevant lines in your repository. See [here](https://help.github.com/en/github/managing-your-work-on-github/creating-a-permanent-link-to-a-code-snippet) for instructions. For example: [(source)](https://github.com/wggster/Starbuzz/blob/ee200f88b5b6cd345e876c264a6d055007ecf35e/app/src/main/java/edu/ucsd/wgg/starbuzz/Drink.java#L6-L23).
 
 The dependency inversion principles states that "high-level modules should not depend on low-level modules". We note that this is not the case in our code, as any module that imports `Banana` will now transitively/implicitly depend on `Gorilla` and `Jungle`! We just wanted a banana, but we got the gorilla holding it, and the whole jungle too.
 
