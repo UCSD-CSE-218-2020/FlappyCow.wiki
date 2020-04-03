@@ -4,9 +4,9 @@ Both the lab work and report are due each Wednesday at midnight ["anywhere on ea
 
 ## 1. FlappyCow Code
 
-For each lab, you should create a pull request from a branch named `lab01`, `lab02`, ... and so forth to the `cse218` branch containing all of your work since the previous turn-in. Then, add the TA (Dylan Lukes) to it for code review using the "Request a Review" panel.
-
 **Note:** the default branch for this project is `cse218`, _not_ `master`!
+
+For each lab, you should create a pull request from a branch named `lab01`, `lab02`, ... and so forth to the `cse218` branch containing all of your work since the previous turn-in. Then, add the TA (Dylan Lukes) to it for code review using the "Request a Review" panel.
 
 Some notes:
   - At the deadline, (~4AM Pacific Time) the instructors will automatically make snapshot copies of your repositories. 
