@@ -47,6 +47,8 @@ The following class dependency diagram illustrates the problem:
 
 ![](https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/uml-before.png)
 
+> **TA Note:** Generally, _dashed_ open arrows are used to indicate "dependency" in UML. The above arrows are technically "association" arrows (which are more general). Please use these undashed arrows, the professor prefers you only use dashed arrows when indicating "implements" (see example below). 
+
 ## Plan
 
 Our plan to address this violation of the Dependency Inversion Principle is to refactor our code to ensure that all classes depend only on interfaces, and not on concrete classes. In particular, we plan to extract an interface from `Gorilla` that embodies "banana ownership", and an interface from `Jungle` that represents an environment in which a gorilla might live.
@@ -81,7 +83,9 @@ Our UML diagram now looks like this:
 
 ![](https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/uml-after.png)
 
-> **TA Note**: Diffs are often much more legible when shown side-by-side. This also works better for slides. One easy way to generate these is to [view the diff on GitHub](https://github.com/wggster/Starbuzz/commit/cbd71ba6b7d96fcce44128f0e46b5909a8f9cb3f?diff=split) and take a screenshot. For example (this example is taken from a different codebase than the rest of this example):
+> **TA Note:** These dashed arrows, with a _closed_ arrowhead, are used to indicate "implements". 
+
+> **TA Note:** Diffs are often much more legible when shown side-by-side. This also works better for slides. One easy way to generate these is to [view the diff on GitHub](https://github.com/wggster/Starbuzz/commit/cbd71ba6b7d96fcce44128f0e46b5909a8f9cb3f?diff=split) and take a screenshot. For example (this example is taken from a different codebase than the rest of this example):
 
 ![](https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/diffexample.png)
 
