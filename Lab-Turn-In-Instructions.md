@@ -1,4 +1,6 @@
-Your project turn-ins consist of 2-3 parts, depending on whether you are presenting to the class or not.
+Your project turn-ins consist of 2-3 parts, depending on whether you are presenting to the class or not: a pull request containing your lab coding work, a postmortem report, and a set of slides. For more information on the report and slides, see [here](https://github.com/UCSD-CSE-218-2020/FlappyCow/wiki/Reports-&-Presentations). 
+
+Both the lab work and report are due each Wednesday at midnight ["anywhere on earth"](https://time.is/Anywhere_on_Earth). If you are in the Pacific timezone, this is 4AM.
 
 ## 1. FlappyCow Code
 
@@ -7,9 +9,11 @@ For each lab, you should create a pull request from a branch named `lab01`, `lab
 **Note:** the default branch for this project is `cse218`, _not_ `master`!
 
 Some notes:
-  - At midnight "anywhere on earth" (~4AM Pacific Time) the instructors will make snapshot copies of your repositories. If you need to make small changes (i.e. to fix typos) after the turn-in, you are welcome to do so, so long as you make a comment explaining the change in your pull request. _However, substantial refactoring done after the deadline will not be graded._
+  - At the deadline, (~4AM Pacific Time) the instructors will automatically make snapshot copies of your repositories. 
+    - If you realize the next morning that you need to make small changes (i.e. to fix typos) after the turn-in, you are welcome to do so, just add a comment explaining the change in your pull request. _However, substantial refactoring or testing done after the deadline will not be graded._
     - **Warning:** the TA knows `git` quite well and will be able to tell if you try to modify timestamps.
 
 ## 2. Postmortem Report
 
-
+- Your report should be turned in via Canvas.
+- Your report has the same deadline as the project pull request: midnight "anywhere on earth". 
