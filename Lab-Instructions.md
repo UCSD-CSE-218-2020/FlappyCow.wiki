@@ -1,7 +1,5 @@
 # Reports & Presentations
 
-This directory will be used for the lab report and presentation components of the course project.
-
 Every week, you will be applying lessons on software design and architecture to the running codebase (FlappyCow) in this repository. With a couple exceptions, all labs involve refactoring and writing code.
 
 In addition to your coding work, you are expected to complete a postmortem report each week, and to prepare slides to present to the class during group presentations.
