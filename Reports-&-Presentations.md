@@ -58,6 +58,7 @@ _For your in-class presentations, information from this section can be omitted._
 ### Important Things to Keep in Mind
 
 - In your report, where appropriate, please "cite" (link) your code.  GitHub allows citing your code down to the line level. This helps the instructors peruse your repository more easily. Please either use footnotes, or a formatted links. 
+    - https://help.github.com/en/github/managing-your-work-on-github/creating-a-permanent-link-to-a-code-snippet
 - Your audience is the rest of the class. You can assume the reader will be familiar with FlappyCow, but don't assume they're familiar with _your version_ of FlappyCow.
 - Your UML diagrams don't need to exhaustively include every single method or class. Include only what is needed to make your point! Less is often more!
 
