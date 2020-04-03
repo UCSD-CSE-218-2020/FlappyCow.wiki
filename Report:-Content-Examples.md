@@ -75,7 +75,7 @@ class Banana {
 + class Jungle implements IEnvironment { }
 ``` 
 
-> **TA Note: **You should cite elided diffs by linking to the GitHub comparison page. For example: [(full diff)](https://github.com/wggster/Starbuzz/commit/cbd71ba6b7d96fcce44128f0e46b5909a8f9cb3f?diff=split)]
+> **TA Note: **If you shorten/crop diff figures, you should cite the full diff by linking to the GitHub comparison page. For example: [(full diff)](https://github.com/wggster/Starbuzz/commit/cbd71ba6b7d96fcce44128f0e46b5909a8f9cb3f?diff=split)
 
 Our UML diagram now looks like this:
 
