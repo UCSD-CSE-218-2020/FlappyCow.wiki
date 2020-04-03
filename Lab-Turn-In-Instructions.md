@@ -14,5 +14,6 @@ Some notes:
 
 ## 2. Postmortem Report
 
-- Your report should be turned in via Canvas.
-- Your report has the same deadline as the project pull request: midnight "anywhere on earth". 
+Your lab reports will be turned in via Canvas, under the "Assignments" tab. Your GitHub Classroom group will be imported into Canvas, so you can submit one assignment as a group.
+
+For more information on the report and slides, see [here](https://github.com/UCSD-CSE-218-2020/FlappyCow/wiki/Reports-&-Presentations).
