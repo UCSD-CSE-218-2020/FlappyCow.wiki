@@ -45,7 +45,7 @@ The dependency inversion principles states that "high-level modules should not d
 
 The following class dependency diagram illustrates the problem:
 
-![](https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/uml-before.png)
+<img src="https://raw.githubusercontent.com/UCSD-CSE-218-2020/FlappyCow/cse218/etc/wiki/uml-before.png" width="200"/>
 
 > **TA Note:** Generally, _dashed_ open arrows are used to indicate "dependency" in UML. The above arrows are technically "association" arrows (which are more general). Please use these undashed arrows, the professor prefers you only use dashed arrows when indicating "implements" (see example below). 
 
