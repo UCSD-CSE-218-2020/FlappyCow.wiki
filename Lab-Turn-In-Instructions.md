@@ -14,6 +14,6 @@ Some notes:
 
 ## 2. Postmortem Report
 
-Your lab reports will be turned in via Canvas, under the "Assignments" tab. Your GitHub Classroom group will be imported into Canvas, so you can submit one assignment as a group.
+Your lab reports will be turned in via Canvas, under the "Assignments" tab in the "Labs" section. Your GitHub Classroom group will be imported into Canvas, so you can submit one assignment as a group.
 
 For more information on the report and slides, see [here](https://github.com/UCSD-CSE-218-2020/FlappyCow/wiki/Reports-&-Presentations).
