@@ -1,6 +1,6 @@
 Your weekly lab turn-ins consist of 2-3 parts, depending on whether you are presenting to the class or not: a pull request containing your lab coding work, a postmortem report, and a set of slides. For more information on the report and slides, see [here](https://github.com/UCSD-CSE-218-2020/FlappyCow/wiki/Reports-&-Presentations). 
 
-Both the lab work and report are due each Wednesday at midnight ["anywhere on earth"](https://time.is/Anywhere_on_Earth). If you are in the Pacific timezone, this is 5AM.
+Both the lab work and report are due the night before Tuesday section at midnight ["anywhere on earth"](https://time.is/Anywhere_on_Earth). If you are in the Pacific timezone, this is 5AM.
 
 ## 1. FlappyCow Code
 
